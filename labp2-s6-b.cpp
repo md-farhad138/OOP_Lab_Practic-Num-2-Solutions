@@ -20,7 +20,7 @@ public:
     //Overload '==' operator to compear two object:
     bool operator ==(Complex& c)
     {
-        return (real = c.real)&&(imaginary == c.imaginary);
+        return (real == c.real)&&(imaginary == c.imaginary);
     }
     void dispplay()
     {
